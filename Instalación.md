@@ -6,4 +6,4 @@
 
 Finalizar con `npm install´
 
-Volver al [enlace](Home)
+Volver al [inicio](Home)
