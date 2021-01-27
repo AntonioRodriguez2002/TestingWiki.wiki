@@ -14,6 +14,6 @@ Haremos un top 5 de menor a mayor precio:
 ### 1. Bugatti La Voiture Noire - $ 19 millones USD
 ![Imagen](https://static.wixstatic.com/media/16ed66_755fd26cf78b45c5a081ef8b7703cd18~mv2.jpg/v1/fill/w_740,h_372,al_c,q_90,usm_0.66_1.00_0.01/16ed66_755fd26cf78b45c5a081ef8b7703cd18~mv2.webp)
 
-Para saber más sobre estos coches visitar las páginas oficiales en este [enlace](Escuderías)
+Para saber más sobre estos coches visitar las páginas oficiales de cada uno en este [enlace](Escuderías)
 
 Volver al [inicio](Home)
