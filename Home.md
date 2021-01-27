@@ -1,9 +1,5 @@
-# Bienvenidos a la wiki del proyecto TestingWiki!
+# Bienvenidos a la wiki del proyecto TheBestCar!
 
-Aquí probaremos la creación de páginas wiki
+En este proyecto mi intención es que la gente vea cuáles son los coches más caros del mundo y que escuderías son las encargadas de que tengan esos precios.
 
-* bla
-* ble
-* bli
-
-Para saber los pasos de instalación del videojuego puedes visitar este [enlace](Instalación)
+Para saber más sobre las escuderías puedes visitar este [enlace](Escuderías)
