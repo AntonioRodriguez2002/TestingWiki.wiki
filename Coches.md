@@ -1,6 +1,6 @@
 ## En este apartado veremos los coches más caros del mundo a día de hoy
 
-Haremos un top 10 de menor a mayor precio:
+Haremos un top 5 de menor a mayor precio:
 (Destacar que los precios aparecerán en dólares estadounidenses)
 
 5. Ferrari Pininfarina Sergio - $ 3 millones USD
